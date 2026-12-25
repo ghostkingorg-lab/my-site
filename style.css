@@ -1,6 +1,4 @@
 
-/* ОСНОВНЫЕ НАСТРОЙКИ */
-
 * {
     margin: 0;
     padding: 0;
@@ -9,653 +7,131 @@
 
 body {
     min-height: 100vh;
-    font-family: 'Segoe UI', sans-serif;
-    color: #ffffff;
-    overflow: hidden;
-    background: #071629;
+    background: linear-gradient(135deg, #090d1c, #17233d, #101426);
+    font-family: Arial, sans-serif;
+    color: white;
+    overflow-x: hidden;
 }
 
-/* ФОНОВОЕ ОФОРМЛЕНИЕ */
-
-.background {
-    position: fixed;
-    inset: 0;
-    background: radial-gradient(circle at 50% 40%, #183e69 0%, transparent 45%), radial-gradient(circle at 15% 80%, #102f55 0%, transparent 40%), linear-gradient(135deg, #061323, #101d3d, #071629);
-    z-index: -2;
-}
-
-.stars {
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background-image: radial-gradient(2px 2px at 10% 20%, #ffffff, transparent), radial-gradient(2px 2px at 30% 70%, #8edfff, transparent), radial-gradient(2px 2px at 70% 25%, #ffffff, transparent), radial-gradient(2px 2px at 85% 65%, #a8dfff, transparent), radial-gradient(2px 2px at 50% 90%, #ffffff, transparent);
-    background-size: 300px 300px;
-    animation: starsMove 25s linear infinite;
-}
-
-/* ГЛАВНЫЙ ЭКРАН */
-
-.main-screen {
+.container {
     min-height: 100vh;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
     position: relative;
-    padding: 30px 20px;
-}
-
-/* ВЕРХНЯЯ НАДПИСЬ */
-
-.top-label {
-    position: absolute;
-    top: 35px;
-    left: 50%;
-    transform: translateX(-50%);
-    color: #8ccfff;
-    font-size: 12px;
-    letter-spacing: 6px;
-    white-space: nowrap;
-    text-shadow: 0 0 15px #50baff;
-}
-
-/* ЦЕНТРАЛЬНАЯ ЧАСТЬ */
-
-.content {
     width: 100%;
-    max-width: 700px;
+    max-width: 550px;
+    padding: 45px 30px;
     text-align: center;
-    animation: appear 1.5s ease;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 215, 120, 0.4);
+    border-radius: 25px;
+    box-shadow: 0 0 40px rgba(255, 200, 100, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.decor {
+    font-size: 45px;
+    color: #ffd77a;
+    margin-bottom: 20px;
 }
 
 .small-text {
-    color: #83bde9;
-    font-size: 11px;
-    letter-spacing: 4px;
-    margin-bottom: 25px;
+    color: #e9c982;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 20px;
 }
-
-/* ЗАГОЛОВОК */
 
 h1 {
-    font-size: clamp(38px, 7vw, 70px);
-    line-height: 1.2;
-    font-weight: 600;
-    margin-bottom: 25px;
-    text-shadow: 0 0 30px #4d9bce44;
+    color: #ffdc91;
+    font-size: clamp(30px, 7vw, 45px);
+    margin-bottom: 20px;
 }
-
-    h1 span {
-        color: #8fd9ff;
-        text-shadow: 0 0 10px #65caff, 0 0 35px #348bcb;
-    }
-
-/* ОПИСАНИЕ */
 
 .description {
-    max-width: 490px;
-    margin: 0 auto;
-    color: #b5cce2;
-    font-size: 16px;
-    line-height: 1.9;
-}
-
-/* ПОДАРОК */
-
-.gift-container {
-    position: relative;
-    width: 180px;
-    height: 150px;
-    margin: 25px auto 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.gift {
-    position: relative;
-    z-index: 2;
-    font-size: 95px;
-    animation: floating 3s ease-in-out infinite;
-    filter: drop-shadow(0 0 15px #75cfff) drop-shadow(0 0 35px #398dca);
-}
-
-.glow {
-    position: absolute;
-    width: 130px;
-    height: 130px;
-    background: #47baff;
-    filter: blur(65px);
-    opacity: 0.35;
-    border-radius: 50%;
-}
-
-/* КНОПКА */
-
-.button-container {
-    display: flex;
-    justify-content: center;
-    margin-top: 15px;
+    color: #d8d8e5;
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
 }
 
 button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 15px;
-    padding: 17px 32px;
-    border: 1px solid #8bd6ff;
-    border-radius: 50px;
-    background: linear-gradient( 135deg, #276b9f, #398fc4, #2867a6 );
-    color: white;
+    background: linear-gradient(135deg, #e8bd69, #a77a32);
+    color: #171525;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 30px;
     font-size: 15px;
-    font-weight: 500;
+    font-weight: bold;
     cursor: pointer;
-    box-shadow: 0 0 20px #3198d655, inset 0 0 15px #ffffff18;
-    transition: all 0.4s ease;
+    transition: 0.3s;
 }
 
     button:hover {
-        transform: translateY(-5px) scale(1.05);
-        box-shadow: 0 0 25px #69caff99, 0 0 50px #398fc455;
-        background: linear-gradient( 135deg, #398fc4, #5ab9eb, #398fc4 );
+        transform: scale(1.05);
+        box-shadow: 0 0 20px rgba(255, 215, 120, 0.4);
     }
 
-.arrow {
-    font-size: 20px;
-    transition: transform 0.3s ease;
+.greeting {
+    display: none;
+    margin-top: 35px;
+    animation: appear 1s ease;
 }
 
-button:hover .arrow {
-    transform: translateX(5px);
+    .greeting h2 {
+        color: #ffdc91;
+        margin-bottom: 20px;
+        font-size: 30px;
+    }
+
+    .greeting p {
+        color: #eeeeee;
+        line-height: 1.9;
+        margin-bottom: 18px;
+        font-size: 16px;
+    }
+
+.signature {
+    color: #ffdc91;
+    margin-top: 25px;
+    font-size: 19px;
 }
 
-/* НИЖНЯЯ НАДПИСЬ */
-
-.bottom-text {
-    margin-top: 40px;
-    color: #648eb4;
-    font-size: 10px;
-    letter-spacing: 4px;
+.snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
 }
 
-/* ДЕКОРАТИВНЫЕ ЭЛЕМЕНТЫ */
-
-.decoration {
+.snowflake {
     position: absolute;
-    color: #9cddff;
-    text-shadow: 0 0 20px #5cbaff;
-    animation: floating 4s ease-in-out infinite;
+    top: -20px;
+    color: white;
+    animation: snowfall linear infinite;
 }
 
-.decoration-one {
-    top: 23%;
-    left: 18%;
-    font-size: 35px;
-}
-
-.decoration-two {
-    bottom: 25%;
-    right: 18%;
-    font-size: 45px;
-    animation-delay: 1s;
-}
-
-.decoration-three {
-    top: 65%;
-    left: 12%;
-    font-size: 25px;
-    animation-delay: 2s;
-}
-
-/* АНИМАЦИИ */
-
-@keyframes floating {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-15px);
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh);
     }
 }
 
 @keyframes appear {
     from {
         opacity: 0;
-        transform: translateY(30px);
+        transform: translateY(20px);
     }
 
     to {
         opacity: 1;
         transform: translateY(0);
-    }
-}
-
-@keyframes starsMove {
-    from {
-        background-position: 0 0;
-    }
-
-    to {
-        background-position: 300px 300px;
-    }
-}
-
-/* АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ */
-
-@media (max-width: 600px) {
-
-    .top-label {
-        top: 25px;
-        font-size: 9px;
-        letter-spacing: 4px;
-    }
-
-    h1 {
-        font-size: 39px;
-    }
-
-    .description {
-        font-size: 14px;
-        padding: 0 10px;
-    }
-
-    .gift {
-        font-size: 80px;
-    }
-
-    .decoration-one {
-        left: 7%;
-    }
-
-    .decoration-two {
-        right: 7%;
-    }
-
-    button {
-        padding: 15px 25px;
-        font-size: 14px;
-    }
-}
-
-/* ИГРОВАЯ СТРАНИЦА */
-
-.game-content {
-    animation: appear 1s ease;
-}
-
-.counter {
-    margin-top: 30px;
-    color: #a9dfff;
-    font-size: 17px;
-}
-
-    .counter span {
-        color: white;
-        font-weight: bold;
-        font-size: 22px;
-    }
-
-.game-area {
-    position: relative;
-    width: 100%;
-    max-width: 550px;
-    height: 220px;
-    margin: 25px auto;
-    border: 1px solid #78bfff33;
-    border-radius: 25px;
-    background: #16365a55;
-    box-shadow: inset 0 0 30px #60baff15;
-}
-
-.hidden-star {
-    position: absolute;
-    padding: 10px;
-    border: none;
-    background: transparent;
-    color: #8bdcff;
-    font-size: 38px;
-    cursor: pointer;
-    animation: floating 3s infinite;
-    box-shadow: none;
-}
-
-    .hidden-star:hover {
-        transform: scale(1.3);
-        background: transparent;
-    }
-
-.star-one {
-    top: 25px;
-    left: 15%;
-}
-
-.star-two {
-    top: 110px;
-    left: 48%;
-    animation-delay: 1s;
-}
-
-.star-three {
-    top: 35px;
-    right: 15%;
-    animation-delay: 2s;
-}
-
-.hidden-star.collected {
-    color: #ffffff;
-    opacity: 0.4;
-    cursor: default;
-    pointer-events: none;
-}
-
-.game-hint {
-    color: #8baed0;
-    font-size: 14px;
-}
-
-@keyframes disappear {
-    to {
-        opacity: 0;
-        transform: scale(0.95);
-    }
-}
-
-/* ИГРА ПОЙМАЙ ЗВЁЗДЫ */
-
-.game-info {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    margin: 30px 0;
-}
-
-.info-card {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding: 15px 35px;
-    background: #183c60aa;
-    border: 1px solid #78caff55;
-    border-radius: 15px;
-    box-shadow: 0 0 20px #4baeff22;
-}
-
-    .info-card span {
-        color: #91c9ef;
-        font-size: 13px;
-    }
-
-    .info-card strong {
-        color: white;
-        font-size: 25px;
-    }
-
-.star-game-area {
-    position: relative;
-    width: 100%;
-    max-width: 550px;
-    height: 280px;
-    margin: 0 auto;
-    overflow: hidden;
-    border: 1px solid #6fcaff66;
-    border-radius: 25px;
-    background: linear-gradient( 135deg, #153b60aa, #102747cc );
-    box-shadow: inset 0 0 35px #52baff22, 0 0 25px #50baff22;
-}
-
-.game-start-text {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    color: #8bcfff;
-    white-space: nowrap;
-}
-
-.moving-star {
-    position: absolute;
-    width: 45px;
-    height: 45px;
-    padding: 0;
-    border: none;
-    background: transparent;
-    color: #a8e5ff;
-    font-size: 35px;
-    cursor: pointer;
-    text-shadow: 0 0 10px #65caff, 0 0 25px #65caff;
-    animation: starAppear 0.3s ease;
-}
-
-    .moving-star:hover {
-        transform: scale(1.4);
-    }
-
-.game-hint {
-    color: #8dbde0;
-    margin-top: 20px;
-    font-size: 14px;
-}
-
-@keyframes starAppear {
-    from {
-        opacity: 0;
-        transform: scale(0);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
-}
-/* ИГРА «НАЙДИ ПАРЫ» */
-
-.crystal-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 15px;
-    width: 100%;
-    max-width: 440px;
-    margin: 30px auto;
-}
-
-.crystal-card {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    border: 1px solid #75caff88;
-    border-radius: 18px;
-    background: linear-gradient(145deg, #17466d, #102b4b);
-    color: #ffffff;
-    font-size: 35px;
-    cursor: pointer;
-    box-shadow: 0 0 15px #55baff22;
-    transition: 0.3s;
-}
-
-    .crystal-card:hover {
-        transform: scale(1.06);
-        background: #205780;
-    }
-
-    .crystal-card.flipped {
-        background: linear-gradient(145deg, #2676a5, #164b75);
-        border-color: #a5e5ff;
-    }
-
-    .crystal-card.matched {
-        background: linear-gradient(145deg, #126b78, #174e68);
-        border-color: #7fffe0;
-        box-shadow: 0 0 20px #62ffe055;
-        cursor: default;
-    }
-
-.final-gift {
-    font-size: 85px;
-    margin: 25px 0;
-    animation: floating 3s ease-in-out infinite;
-}
-
-/* Для телефона */
-
-@media (max-width: 600px) {
-    .crystal-grid {
-        max-width: 340px;
-        gap: 10px;
-    }
-
-    .crystal-card {
-        font-size: 27px;
-        border-radius: 13px;
-    }
-}
-/* ИСПРАВЛЕНИЕ ВЫСОТЫ И ПРОКРУТКИ */
-
-html {
-    min-height: 100%;
-}
-
-body {
-    min-height: 100vh;
-    height: auto;
-    overflow-x: hidden;
-    overflow-y: auto;
-}
-
-.main-screen {
-    min-height: 100vh;
-    height: auto;
-    padding: 40px 20px 60px;
-    box-sizing: border-box;
-    overflow: visible;
-}
-
-.game-content {
-    width: 100%;
-    max-width: 750px;
-    margin: 0 auto;
-    padding-bottom: 30px;
-}
-
-.crystal-grid {
-    margin-bottom: 35px;
-}
-
-.game-hint {
-    margin-bottom: 30px;
-}
-
-/* GENSHIN IMPACT QUIZ */
-
-.quiz-content {
-    max-width: 750px;
-    width: 100%;
-    margin: 0 auto;
-}
-
-.quiz-progress {
-    color: #9bdcff;
-    font-size: 16px;
-    margin: 25px 0 10px;
-}
-
-.quiz-score {
-    color: #ffe69a;
-    font-size: 18px;
-    margin-bottom: 25px;
-}
-
-.quiz-question {
-    color: white;
-    font-size: 23px;
-    font-weight: 600;
-    line-height: 1.5;
-    padding: 25px;
-    margin: 20px 0;
-    background: #163858bb;
-    border: 1px solid #75caff66;
-    border-radius: 20px;
-}
-
-.quiz-options {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-    width: 100%;
-    max-width: 600px;
-    margin: 25px auto;
-}
-
-.quiz-option {
-    min-height: 65px;
-    padding: 15px;
-    border: 1px solid #75caff77;
-    border-radius: 15px;
-    background: linear-gradient(135deg, #17466d, #102b4b);
-    color: white;
-    font-size: 17px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-    .quiz-option:hover {
-        transform: translateY(-3px);
-        background: #24638d;
-    }
-
-    .quiz-option.correct {
-        background: #126b78;
-        border-color: #7fffe0;
-        box-shadow: 0 0 20px #62ffe055;
-    }
-
-    .quiz-option.wrong {
-        background: #783e5a;
-        border-color: #ff9ebd;
-    }
-
-.quiz-feedback {
-    color: #c5eaff;
-    font-size: 16px;
-    line-height: 1.6;
-    margin: 20px auto;
-    max-width: 600px;
-}
-
-    .quiz-feedback strong {
-        color: #8fe3ff;
-        font-size: 20px;
-    }
-
-.next-question {
-    margin: 20px auto;
-}
-
-    .next-question[hidden] {
-        display: none;
-    }
-
-.quiz-result-score {
-    color: #a6e6ff;
-    font-size: 55px;
-    font-weight: bold;
-    margin: 25px;
-    text-shadow: 0 0 20px #55baff;
-}
-
-@media (max-width: 600px) {
-    .quiz-options {
-        grid-template-columns: 1fr;
-        gap: 10px;
-    }
-
-    .quiz-question {
-        font-size: 19px;
-        padding: 18px;
-    }
-
-    .quiz-option {
-        min-height: 55px;
-        font-size: 15px;
     }
 }
