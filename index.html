@@ -1,79 +1,75 @@
 
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>A Little Surprise</title>
-
+    <title>С Новым 2027 годом!</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Фоновое оформление -->
-    <div class="background"></div>
-    <div class="stars"></div>
+    <div class="snow" id="snow"></div>
 
-    <!-- Главный экран -->
-    <main class="main-screen">
+    <main class="container">
 
-        <div class="top-label">
-            ✦ A LITTLE SURPRISE ✦
-        </div>
+        <div class="card" id="card">
 
-        <div class="content">
+            <div class="decor">❄</div>
 
-            <div class="small-text">
-                SOMEONE PREPARED SOMETHING FOR YOU
-            </div>
+            <p class="small-text">Особенное поздравление</p>
 
-            <h1>
-                Это маленький<br>
-                <span>сюрприз для тебя</span>
-            </h1>
+            <h1>С Новым годом!</h1>
 
             <p class="description">
-                Иногда самые прекрасные вещи
-                начинаются с маленького приключения.
-                И сегодня тебя ждёт кое-что особенное...
+                У меня для тебя есть кое-что особенное...
             </p>
 
-            <div class="gift-container">
+            <button id="myButton">
+                Открыть поздравление ✨
+            </button>
 
-                <div class="glow"></div>
 
-                <div class="gift">
-                    🎁
+            <div class="greeting" id="greeting">
+
+                <h2>Для тебя, Габи ❤️</h2>
+
+                <p>
+                    Знаешь, в этом году я хотел бы пожелать
+                    тебе чего-то особенного...
+                </p>
+
+                <p>
+                    Пусть твои глаза всегда сияют от счастья,
+                    улыбка никогда не исчезает с лица,
+                    а каждый день приносит что-нибудь хорошее.
+                </p>
+
+                <p>
+                    Желаю тебе исполнения самых заветных
+                    желаний, много приятных сюрпризов
+                    и людей рядом, с которыми ты можешь
+                    быть самой собой.
+                </p>
+
+                <div class="special-message">
+                    А ещё...
+                    <br>
+                    Надеюсь, в новом году у меня будет
+                    больше поводов видеть твою улыбку.
+                </div>
+
+                <div class="signature">
+                    С Новым 2027 годом! ✨
                 </div>
 
             </div>
 
-            <div class="button-container">
-
-                <button id="startButton">
-                    <span>Начать приключение</span>
-                    <span class="arrow">→</span>
-                </button>
-
-            </div>
-
-            <div class="bottom-text">
-                MADE ESPECIALLY FOR YOU ♡
-            </div>
 
         </div>
-
-        <div class="decoration decoration-one">✦</div>
-        <div class="decoration decoration-two">✧</div>
-        <div class="decoration decoration-three">♡</div>
 
     </main>
 
     <script src="script.js"></script>
-
 </body>
-
 </html>
